@@ -1,0 +1,4 @@
+
+# Dependencies and generated build files
+node_modules/
+.next/

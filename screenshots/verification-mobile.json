@@ -1,0 +1,21 @@
+{
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "images": [],
+  "anchors": [],
+  "viewports": {
+    "mobile": {
+      "innerWidth": 390,
+      "scrollHeight": 17012
+    }
+  },
+  "horizontalOverflow": {
+    "mobile": {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "offenders": []
+    }
+  },
+  "captures": []
+}

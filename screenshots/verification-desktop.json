@@ -1,0 +1,181 @@
+{
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "images": [
+    {
+      "src": "http://localhost:3000/images/profile.jpg",
+      "complete": true,
+      "naturalWidth": 2584,
+      "naturalHeight": 5604
+    },
+    {
+      "src": "http://localhost:3000/_next/image?url=%2Fimages%2Fprofile.jpg&w=640&q=75",
+      "complete": true,
+      "naturalWidth": 576,
+      "naturalHeight": 1249
+    }
+  ],
+  "anchors": [
+    {
+      "href": "#home",
+      "text": "SHASHIDHAR BIRADAR"
+    },
+    {
+      "href": "#home",
+      "text": "Home"
+    },
+    {
+      "href": "#about",
+      "text": "About"
+    },
+    {
+      "href": "#skills",
+      "text": "Skills"
+    },
+    {
+      "href": "#experience",
+      "text": "Experience"
+    },
+    {
+      "href": "#projects",
+      "text": "Projects"
+    },
+    {
+      "href": "#contact",
+      "text": "Contact"
+    },
+    {
+      "href": "/resume/Shashidhar_Biradar_Resume.pdf",
+      "text": "Resume"
+    },
+    {
+      "href": "https://github.com/shashidhar09062",
+      "text": ""
+    },
+    {
+      "href": "https://www.linkedin.com/in/shashidhar-biradar-75a1562b2/",
+      "text": ""
+    },
+    {
+      "href": "/resume/Shashidhar_Biradar_Resume.pdf",
+      "text": "Download Resume"
+    },
+    {
+      "href": "https://github.com/shashidhar09062",
+      "text": ""
+    },
+    {
+      "href": "https://www.linkedin.com/in/shashidhar-biradar-75a1562b2/",
+      "text": ""
+    },
+    {
+      "href": "/resume/Shashidhar_Biradar_Resume.pdf",
+      "text": "Resume(PDF download)"
+    },
+    {
+      "href": "/resume/Shashidhar_Biradar_Resume.pdf",
+      "text": "Download resume"
+    },
+    {
+      "href": "mailto:shashidharbiradar24@gmail.com",
+      "text": "shashidharbiradar24@gmail.com"
+    },
+    {
+      "href": "/resume/Shashidhar_Biradar_Resume.pdf",
+      "text": "Full details in the resume"
+    },
+    {
+      "href": "https://github.com/shashidhar09062",
+      "text": "GitHub profile"
+    },
+    {
+      "href": "/resume/Shashidhar_Biradar_Resume.pdf",
+      "text": "Education and training on the resume"
+    },
+    {
+      "href": "mailto:shashidharbiradar24@gmail.com",
+      "text": "shashidharbiradar24@gmail.com"
+    },
+    {
+      "href": "https://www.linkedin.com/in/shashidhar-biradar-75a1562b2/",
+      "text": "LinkedInshashidhar-biradar"
+    },
+    {
+      "href": "https://github.com/shashidhar09062",
+      "text": "GitHubshashidhar09062"
+    },
+    {
+      "href": "/resume/Shashidhar_Biradar_Resume.pdf",
+      "text": "Download resume"
+    },
+    {
+      "href": "#about",
+      "text": "About"
+    },
+    {
+      "href": "#skills",
+      "text": "Skills"
+    },
+    {
+      "href": "#experience",
+      "text": "Experience"
+    },
+    {
+      "href": "#projects",
+      "text": "Projects"
+    },
+    {
+      "href": "#training",
+      "text": "Education"
+    },
+    {
+      "href": "#contact",
+      "text": "Contact"
+    },
+    {
+      "href": "https://github.com/shashidhar09062",
+      "text": ""
+    },
+    {
+      "href": "https://www.linkedin.com/in/shashidhar-biradar-75a1562b2/",
+      "text": ""
+    },
+    {
+      "href": "mailto:shashidharbiradar24@gmail.com",
+      "text": ""
+    }
+  ],
+  "viewports": {
+    "desktop": {
+      "innerWidth": 1440,
+      "scrollHeight": 10876
+    }
+  },
+  "horizontalOverflow": {
+    "desktop": {
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "offenders": []
+    }
+  },
+  "captures": [],
+  "resume": {
+    "status": 200,
+    "type": "application/pdf"
+  },
+  "profile": {
+    "status": 200,
+    "type": "image/jpeg"
+  },
+  "anchorTargets": {
+    "home": true,
+    "about": true,
+    "skills": true,
+    "experience": true,
+    "projects": true,
+    "principles": true,
+    "training": true,
+    "contact": true
+  }
+}

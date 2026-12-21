@@ -1,0 +1,244 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Central colour system */
+  --bg: #17191C;
+  --bg-secondary: #202428;
+  --panel-inset: #1B1F22;
+  --graphite: #17191C;
+  --deep-graphite: #202428;
+  --elevated: #292E32;
+  --surface: #202428;
+  --surface-elevated: #292E32;
+  --steel: #3D454A;
+  --industrial-steel: #3D454A;
+  --secondary-steel: #556067;
+  --metallic: #C4C8C8;
+  --ivory: #F2F0E9;
+  --silver: #B5BBC0;
+  --text-primary: #F2F0E9;
+  --text-secondary: #B5BBC0;
+  --text-muted: #858D93;
+  --electric-orange: #E97845;
+  --accent: #E97845;
+  --accent-bright: #FF8655;
+  --accent-dim: #C9612F;
+  --copper: #A56B4D;
+  --muted-orange: #A56B4D;
+  --border: #3A4145;
+  --border-strong: #4A545B;
+  --ok: #8FB7A0;
+  --background: #17191C;
+  --foreground: #F2F0E9;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 72px;
+  background: var(--bg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--bg);
+  font-family: var(--font-inter), 'Inter', system-ui, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: rgba(255, 113, 56, 0.3);
+  color: #F2F0E9;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--steel);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--electric-orange);
+}
+
+@layer components {
+  .ed-section {
+    position: relative;
+    border-top: 1px solid var(--border);
+    padding-block: clamp(3.25rem, 6vw, 5.5rem);
+    background: var(--bg);
+  }
+
+  .ed-section-alt {
+    background: var(--bg-secondary);
+  }
+
+  .ed-shell {
+    width: 100%;
+    max-width: 1320px;
+    margin-inline: auto;
+    padding-inline: clamp(1.15rem, 4vw, 3.5rem);
+  }
+
+  .ed-eyebrow {
+    font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+
+  .ed-display {
+    font-family: var(--font-instrument-serif), Georgia, 'Times New Roman', serif;
+    font-weight: 400;
+    font-size: clamp(2.15rem, 4.6vw, 4.1rem);
+    line-height: 1.02;
+    letter-spacing: -0.02em;
+    color: var(--text-primary);
+    text-wrap: balance;
+  }
+
+  .ed-display-sm {
+    font-family: var(--font-instrument-serif), Georgia, 'Times New Roman', serif;
+    font-weight: 400;
+    font-size: clamp(1.55rem, 2.4vw, 2.15rem);
+    line-height: 1.08;
+    letter-spacing: -0.015em;
+    color: var(--text-primary);
+    text-wrap: balance;
+  }
+
+  .ed-lede {
+    color: var(--text-secondary);
+    font-size: clamp(0.98rem, 1.1vw, 1.1rem);
+    line-height: 1.7;
+    max-width: 52ch;
+  }
+
+  .ed-label {
+    font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
+    font-size: 0.64rem;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+
+  .ed-btn {
+    @apply inline-flex items-center justify-center gap-2.5 px-5 py-3 text-sm font-medium rounded-md transition-all duration-200;
+    background: var(--electric-orange);
+    color: #151719;
+    border: 1px solid var(--electric-orange);
+  }
+  .ed-btn:hover {
+    background: #ff8352;
+    border-color: #ff8352;
+  }
+
+  .ed-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2.5 px-5 py-3 text-sm font-medium rounded-md transition-all duration-200;
+    background: var(--surface-elevated);
+    border: 1px solid var(--border-strong);
+    color: var(--text-primary);
+  }
+  .ed-btn-secondary:hover {
+    border-color: var(--electric-orange);
+    color: var(--electric-orange);
+  }
+
+  .ed-btn-ghost {
+    @apply inline-flex items-center justify-center gap-2.5 px-5 py-3 text-sm font-medium rounded-md transition-all duration-200;
+    border: 1px solid transparent;
+    color: var(--text-secondary);
+  }
+  .ed-btn-ghost:hover {
+    border-color: var(--border-strong);
+    color: var(--text-primary);
+  }
+
+  .ed-tag {
+    @apply inline-flex items-center gap-1.5 rounded-sm px-2.5 py-1 text-[0.68rem] font-medium tracking-wide;
+    border: 1px solid var(--border);
+    background: rgba(41, 47, 51, 0.5);
+    color: var(--text-secondary);
+    font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
+  }
+
+  .ed-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--text-primary);
+    transition: color 0.25s ease;
+  }
+  .ed-link:hover {
+    color: var(--electric-orange);
+  }
+
+  .ed-panel {
+    background: var(--surface-elevated);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+  }
+
+  .ed-photo {
+    filter: saturate(0.82) contrast(1.03) brightness(0.94);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@keyframes pulseDot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(0.85); }
+}
+.animate-pulse-dot {
+  animation: pulseDot 2.2s ease-in-out infinite;
+}
+
+@keyframes flowDash {
+  to { stroke-dashoffset: -24; }
+}
+.animate-flow-dash {
+  animation: flowDash 1.4s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pulse-dot,
+  .animate-flow-dash {
+    animation: none;
+  }
+}

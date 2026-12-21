@@ -1,0 +1,285 @@
+{
+  "base": "http://127.0.0.1:3100",
+  "desktop": {
+    "label": "desktop",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "reducedMotion": true,
+    "totalCanvases": 0,
+    "results": [
+      {
+        "id": "home",
+        "found": true,
+        "canvases": 0,
+        "canvasesWithWebGL": 0,
+        "canvasSizes": [],
+        "renderedHtmlNodes": 0,
+        "textLength": 291
+      },
+      {
+        "id": "about",
+        "found": true,
+        "canvases": 0,
+        "canvasesWithWebGL": 0,
+        "canvasSizes": [],
+        "renderedHtmlNodes": 0,
+        "textLength": 1937
+      },
+      {
+        "id": "skills",
+        "found": true,
+        "canvases": 0,
+        "canvasesWithWebGL": 0,
+        "canvasSizes": [],
+        "renderedHtmlNodes": 0,
+        "textLength": 3018
+      },
+      {
+        "id": "experience",
+        "found": true,
+        "canvases": 0,
+        "canvasesWithWebGL": 0,
+        "canvasSizes": [],
+        "renderedHtmlNodes": 0,
+        "textLength": 2199
+      },
+      {
+        "id": "projects",
+        "found": true,
+        "canvases": 0,
+        "canvasesWithWebGL": 0,
+        "canvasSizes": [],
+        "renderedHtmlNodes": 0,
+        "textLength": 1914
+      },
+      {
+        "id": "principles",
+        "found": true,
+        "canvases": 0,
+        "canvasesWithWebGL": 0,
+        "canvasSizes": [],
+        "renderedHtmlNodes": 0,
+        "textLength": 2571
+      },
+      {
+        "id": "training",
+        "found": true,
+        "canvases": 0,
+        "canvasesWithWebGL": 0,
+        "canvasSizes": [],
+        "renderedHtmlNodes": 0,
+        "textLength": 1624
+      },
+      {
+        "id": "contact",
+        "found": true,
+        "canvases": 0,
+        "canvasesWithWebGL": 0,
+        "canvasSizes": [],
+        "renderedHtmlNodes": 0,
+        "textLength": 702
+      }
+    ],
+    "assets": {
+      "/images/profile.jpg": {
+        "status": 200,
+        "contentType": "image/jpeg",
+        "bytes": 4969840
+      },
+      "/resume/Shashidhar_Biradar_Resume.pdf": {
+        "status": 200,
+        "contentType": "application/pdf",
+        "bytes": 112050
+      }
+    },
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+    ],
+    "pageErrors": []
+  },
+  "mobile": {
+    "label": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "reducedMotion": true,
+    "totalCanvases": 0,
+    "results": [
+      {
+        "id": "home",
+        "found": true,
+        "canvases": 0,
+        "canvasesWithWebGL": 0,
+        "canvasSizes": [],
+        "renderedHtmlNodes": 0,
+        "textLength": 291
+      },
+      {
+        "id": "about",
+        "found": true,
+        "canvases": 0,
+        "canvasesWithWebGL": 0,
+        "canvasSizes": [],
+        "renderedHtmlNodes": 0,
+        "textLength": 1937
+      },
+      {
+        "id": "skills",
+        "found": true,
+        "canvases": 0,
+        "canvasesWithWebGL": 0,
+        "canvasSizes": [],
+        "renderedHtmlNodes": 0,
+        "textLength": 3018
+      },
+      {
+        "id": "experience",
+        "found": true,
+        "canvases": 0,
+        "canvasesWithWebGL": 0,
+        "canvasSizes": [],
+        "renderedHtmlNodes": 0,
+        "textLength": 2199
+      },
+      {
+        "id": "projects",
+        "found": true,
+        "canvases": 0,
+        "canvasesWithWebGL": 0,
+        "canvasSizes": [],
+        "renderedHtmlNodes": 0,
+        "textLength": 1914
+      },
+      {
+        "id": "principles",
+        "found": true,
+        "canvases": 0,
+        "canvasesWithWebGL": 0,
+        "canvasSizes": [],
+        "renderedHtmlNodes": 0,
+        "textLength": 2571
+      },
+      {
+        "id": "training",
+        "found": true,
+        "canvases": 0,
+        "canvasesWithWebGL": 0,
+        "canvasSizes": [],
+        "renderedHtmlNodes": 0,
+        "textLength": 1624
+      },
+      {
+        "id": "contact",
+        "found": true,
+        "canvases": 0,
+        "canvasesWithWebGL": 0,
+        "canvasSizes": [],
+        "renderedHtmlNodes": 0,
+        "textLength": 702
+      }
+    ],
+    "assets": {
+      "/images/profile.jpg": {
+        "status": 200,
+        "contentType": "image/jpeg",
+        "bytes": 4969840
+      },
+      "/resume/Shashidhar_Biradar_Resume.pdf": {
+        "status": 200,
+        "contentType": "application/pdf",
+        "bytes": 112050
+      }
+    },
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+    ],
+    "pageErrors": []
+  },
+  "animation": {
+    "label": "animation",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "reducedMotion": false,
+    "totalCanvases": 0,
+    "results": [
+      {
+        "id": "home",
+        "found": true,
+        "canvases": 0,
+        "canvasesWithWebGL": 0,
+        "canvasSizes": [],
+        "renderedHtmlNodes": 0,
+        "textLength": 291
+      },
+      {
+        "id": "about",
+        "found": true,
+        "canvases": 0,
+        "canvasesWithWebGL": 0,
+        "canvasSizes": [],
+        "renderedHtmlNodes": 0,
+        "textLength": 1937
+      },
+      {
+        "id": "projects",
+        "found": true,
+        "canvases": 0,
+        "canvasesWithWebGL": 0,
+        "canvasSizes": [],
+        "renderedHtmlNodes": 0,
+        "textLength": 1914
+      },
+      {
+        "id": "contact",
+        "found": true,
+        "canvases": 0,
+        "canvasesWithWebGL": 0,
+        "canvasSizes": [],
+        "renderedHtmlNodes": 0,
+        "textLength": 702
+      }
+    ],
+    "assets": {
+      "/images/profile.jpg": {
+        "status": 200,
+        "contentType": "image/jpeg",
+        "bytes": 4969840
+      },
+      "/resume/Shashidhar_Biradar_Resume.pdf": {
+        "status": 200,
+        "contentType": "application/pdf",
+        "bytes": 112050
+      }
+    },
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+    ],
+    "pageErrors": []
+  }
+}

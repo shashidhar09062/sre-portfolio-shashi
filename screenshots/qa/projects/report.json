@@ -1,0 +1,349 @@
+{
+  "errors": [],
+  "pages": {
+    "desktop-1440": {
+      "home": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "docOverflow": false,
+        "overflowEls": [],
+        "canvases": [
+          {
+            "w": 1440,
+            "h": 836
+          }
+        ],
+        "labels": 0,
+        "heroAnimDiff": 514392,
+        "heroBox": {
+          "top": 64,
+          "w": 1440,
+          "h": 836,
+          "visibleAtLoad": true
+        }
+      },
+      "trio": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "docOverflow": false,
+        "overflowEls": [],
+        "canvases": [
+          {
+            "w": 795,
+            "h": 600
+          }
+        ],
+        "labels": 9,
+        "animDiff": 66963
+      },
+      "nexus": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "docOverflow": false,
+        "overflowEls": [],
+        "canvases": [
+          {
+            "w": 1206,
+            "h": 660
+          }
+        ],
+        "labels": 28,
+        "animDiff": 150751
+      }
+    },
+    "laptop-1024": {
+      "home": {
+        "scrollWidth": 1024,
+        "clientWidth": 1024,
+        "docOverflow": false,
+        "overflowEls": [],
+        "canvases": [
+          {
+            "w": 1024,
+            "h": 704
+          }
+        ],
+        "labels": 0,
+        "heroAnimDiff": 352875,
+        "heroBox": {
+          "top": 64,
+          "w": 1024,
+          "h": 704,
+          "visibleAtLoad": true
+        }
+      },
+      "trio": {
+        "scrollWidth": 1024,
+        "clientWidth": 1024,
+        "docOverflow": false,
+        "overflowEls": [],
+        "canvases": [
+          {
+            "w": 940,
+            "h": 560
+          }
+        ],
+        "labels": 9,
+        "animDiff": 73786
+      },
+      "nexus": {
+        "scrollWidth": 1024,
+        "clientWidth": 1024,
+        "docOverflow": false,
+        "overflowEls": [],
+        "canvases": [
+          {
+            "w": 940,
+            "h": 600
+          }
+        ],
+        "labels": 28,
+        "animDiff": 123387
+      }
+    },
+    "tablet-768": {
+      "home": {
+        "scrollWidth": 768,
+        "clientWidth": 768,
+        "docOverflow": false,
+        "overflowEls": [],
+        "canvases": [
+          {
+            "w": 768,
+            "h": 380
+          }
+        ],
+        "labels": 0,
+        "heroAnimDiff": 42134,
+        "heroBox": {
+          "top": 373,
+          "w": 768,
+          "h": 380,
+          "visibleAtLoad": true
+        }
+      },
+      "trio": {
+        "scrollWidth": 768,
+        "clientWidth": 768,
+        "docOverflow": false,
+        "overflowEls": [],
+        "canvases": [
+          {
+            "w": 705,
+            "h": 480
+          }
+        ],
+        "labels": 9,
+        "animDiff": 57790
+      },
+      "nexus": {
+        "scrollWidth": 768,
+        "clientWidth": 768,
+        "docOverflow": false,
+        "overflowEls": [],
+        "canvases": [
+          {
+            "w": 705,
+            "h": 500
+          }
+        ],
+        "labels": 28,
+        "animDiff": 92110
+      }
+    },
+    "mobile-390": {
+      "home": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "docOverflow": false,
+        "overflowEls": [],
+        "canvases": [
+          {
+            "w": 390,
+            "h": 300
+          }
+        ],
+        "labels": 0,
+        "heroAnimDiff": 26110,
+        "heroBox": {
+          "top": 377,
+          "w": 390,
+          "h": 300,
+          "visibleAtLoad": true
+        }
+      },
+      "trio": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "docOverflow": false,
+        "overflowEls": [],
+        "canvases": [
+          {
+            "w": 351,
+            "h": 320
+          }
+        ],
+        "labels": 2,
+        "animDiff": 26278
+      },
+      "nexus": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "docOverflow": false,
+        "overflowEls": [],
+        "canvases": [
+          {
+            "w": 351,
+            "h": 320
+          }
+        ],
+        "labels": 2,
+        "animDiff": 37947
+      }
+    },
+    "mobile-360": {
+      "home": {
+        "scrollWidth": 360,
+        "clientWidth": 360,
+        "docOverflow": false,
+        "overflowEls": [],
+        "canvases": [
+          {
+            "w": 360,
+            "h": 300
+          }
+        ],
+        "labels": 0,
+        "heroAnimDiff": 25408,
+        "heroBox": {
+          "top": 377,
+          "w": 360,
+          "h": 300,
+          "visibleAtLoad": true
+        }
+      },
+      "trio": {
+        "scrollWidth": 360,
+        "clientWidth": 360,
+        "docOverflow": false,
+        "overflowEls": [],
+        "canvases": [
+          {
+            "w": 321,
+            "h": 320
+          }
+        ],
+        "labels": 2,
+        "animDiff": 23097
+      },
+      "nexus": {
+        "scrollWidth": 360,
+        "clientWidth": 360,
+        "docOverflow": false,
+        "overflowEls": [],
+        "canvases": [
+          {
+            "w": 321,
+            "h": 320
+          }
+        ],
+        "labels": 2,
+        "animDiff": 33328
+      }
+    }
+  },
+  "checks": {
+    "trio": {
+      "initialTitle": "User request",
+      "afterPlay": "STEP 1 / 6",
+      "titleAfterPlay": "API request",
+      "afterPause": "STEP 2 / 6",
+      "memoryStart": "User request",
+      "memoryStep4": "Memory retrieval",
+      "memoryTimelineCurrent": "4\nMemory retrieval\nMemory module returns stored context.",
+      "memoryTimelineItems": 7,
+      "toolsStep5": "Tool execution",
+      "replayStatus": "STEP 1 / 7",
+      "inspectorName": "Agent orchestrator",
+      "resetStatus": "STEP 1 / 7"
+    },
+    "nexus": {
+      "initialTitle": "Traffic enters the gateway",
+      "normalPlaying": "STEP 1 / 6",
+      "normalTitle": "Request reaches application services",
+      "normalMetrics": "REQUEST RATE\n120 req/s\nERROR RATE\n0.2%\nP95 LATENCY\n180 ms\nHEALTHY BACKEND PODS\n3 / 3",
+      "normalLogs": 2,
+      "failureTitle": "Logs are collected",
+      "failureAlerts": "ALERTS\n\nILLUSTRATIVE\nFIRING\nBackendUnhealthy\nWARNING\n\nBackend health check failing for 1 minute (illustrative).\n\nSOURCE: PROMETHEUS RULE",
+      "failureLogs": 4,
+      "failureMetrics": "REQUEST RATE\n120 req/s\nERROR RATE\n41%\nP95 LATENCY\n2.6 s\nERROR LOG LINES / MIN\n18",
+      "investigationTitle": "Incident report is produced",
+      "reportPanel": "INCIDENT REPORT\n\nILLUSTRATIVE\nDRAFT — AWAITING HUMAN APPROVAL\nIncident report — complete draft\n\nIllustrative investigation of a backend failure using simulated metrics and logs. No production system is monitored by this page.\n\nEVIDENCE\n\nError rate rose to 38% (illustrative).\nBackend logs show upstream connection refused (illustrative).\nHealthy backend pods reported as 1 / 3 (illustrative).\n\nPROBAB",
+      "reportPresent": true,
+      "recoveryStart": "Recovery recommendation",
+      "awaitingTitle": "Human approval requested",
+      "awaitingStatus": "STEP 2 / 7",
+      "approveVisible": true,
+      "nextDisabledWhileWaiting": true,
+      "afterApproveTitle": "Visitor approves the simulated action",
+      "finalTitle": "Incident is marked resolved",
+      "finalReport": "INCIDENT REPORT\n\nILLUSTRATIVE\nRESOLVED — SIMULATION COMPLETE\nIncident report (simulation)\n\nSimulated recovery completed after visitor approval. Backend and monitoring returned to normal illustrative values. No real infrastructure was changed.\n\nEVIDENCE\n\nHealth",
+      "finalAlerts": "ALERTS\n\nILLUSTRATIVE\nRESOLVED\nBackendUnhealthy\nINFO\n\nAlert resolved (illustrative).\n\nSOURCE: ALERTMANAGER\n\nRESOLVED\nIncidentResolved\nINFO\n\nIncident marked resolved in the simulation.\n\nSOURCE: INCIDENT",
+      "resetTitle": "Recovery recommendation",
+      "resetStatus": "STEP 1 / 7",
+      "layerCounts": {
+        "before": 4,
+        "after": 2
+      },
+      "layerCaption": "8 COMPONENTS · INCIDENT RESPONSE",
+      "inspectorName": "Prometheus"
+    }
+  },
+  "reduced": {
+    "homeAnimDiff": 0,
+    "home": {
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "docOverflow": false,
+      "overflowEls": [],
+      "canvases": [
+        {
+          "w": 1440,
+          "h": 836
+        }
+      ],
+      "labels": 0
+    },
+    "trioAnimDiff": 0,
+    "trio": {
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "docOverflow": false,
+      "overflowEls": [],
+      "canvases": [
+        {
+          "w": 795,
+          "h": 600
+        }
+      ],
+      "labels": 9
+    },
+    "trioNextTitle": "API request",
+    "nexusAnimDiff": 0,
+    "nexus": {
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "docOverflow": false,
+      "overflowEls": [],
+      "canvases": [
+        {
+          "w": 1206,
+          "h": 660
+        }
+      ],
+      "labels": 28
+    },
+    "nexusAwaiting": "Human approval requested",
+    "nexusApproveVisible": true
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "images": [],
+  "anchors": [],
+  "viewports": {
+    "mobile": {
+      "innerWidth": 604,
+      "scrollHeight": 16663
+    }
+  },
+  "horizontalOverflow": {
+    "mobile": {
+      "viewport": 390,
+      "scrollWidth": 604,
+      "offenders": [
+        {
+          "tag": "div",
+          "className": "container h-full flex items-center justify-between",
+          "left": 0,
+          "right": 604
+        },
+        {
+          "tag": "button",
+          "className": "md:hidden p-2 rounded-lg text-textSecondary hover:text-primary hover:bg-surfaceElevated transition-colors focus:outline-",
+          "left": 548,
+          "right": 588
+        },
+        {
+          "tag": "svg",
+          "className": "",
+          "left": 556,
+          "right": 580
+        },
+        {
+          "tag": "line",
+          "className": "",
+          "left": 560,
+          "right": 576
+        },
+        {
+          "tag": "line",
+          "className": "",
+          "left": 560,
+          "right": 576
+        },
+        {
+          "tag": "line",
+          "className": "",
+          "left": 560,
+          "right": 576
+        },
+        {
+          "tag": "div",
+          "className": "lg:col-span-4",
+          "left": 20,
+          "right": 604
+        },
+        {
+          "tag": "div",
+          "className": "",
+          "left": 20,
+          "right": 604
+        }
+      ]
+    }
+  },
+  "captures": [
+    {
+      "section": "about",
+      "label": "mobile",
+      "width": 390,
+      "top": 0,
+      "height": 3057.609375,
+      "viewportHeight": 844,
+      "slices": [
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.about-mobile-0.png",
+          "scrollY": 0
+        },
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.about-mobile-1.png",
+          "scrollY": 704
+        },
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.about-mobile-2.png",
+          "scrollY": 1408
+        },
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.about-mobile-3.png",
+          "scrollY": 2112
+        },
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.about-mobile-4.png",
+          "scrollY": 2816
+        }
+      ],
+      "output": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/about-mobile.png"
+    },
+    {
+      "section": "skills",
+      "label": "mobile",
+      "width": 390,
+      "top": 3057.609375,
+      "height": 2064.125,
+      "viewportHeight": 844,
+      "slices": [
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.skills-mobile-0.png",
+          "scrollY": 3058
+        },
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.skills-mobile-1.png",
+          "scrollY": 3762
+        },
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.skills-mobile-2.png",
+          "scrollY": 4466
+        }
+      ],
+      "output": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/skills-mobile.png"
+    },
+    {
+      "section": "experience",
+      "label": "mobile",
+      "width": 390,
+      "top": 5121.734375,
+      "height": 2300.5,
+      "viewportHeight": 844,
+      "slices": [
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.experience-mobile-0.png",
+          "scrollY": 5122
+        },
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.experience-mobile-1.png",
+          "scrollY": 5826
+        },
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.experience-mobile-2.png",
+          "scrollY": 6530
+        },
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.experience-mobile-3.png",
+          "scrollY": 7234
+        }
+      ],
+      "output": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/experience-mobile.png"
+    },
+    {
+      "section": "projects",
+      "label": "mobile",
+      "width": 390,
+      "top": 7422.234375,
+      "height": 4253.875,
+      "viewportHeight": 844,
+      "slices": [
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.projects-mobile-0.png",
+          "scrollY": 7422
+        },
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.projects-mobile-1.png",
+          "scrollY": 8126
+        },
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.projects-mobile-2.png",
+          "scrollY": 8830
+        },
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.projects-mobile-3.png",
+          "scrollY": 9534
+        },
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.projects-mobile-4.png",
+          "scrollY": 10238
+        },
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.projects-mobile-5.png",
+          "scrollY": 10942
+        },
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.projects-mobile-6.png",
+          "scrollY": 11646
+        }
+      ],
+      "output": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/projects-mobile.png"
+    },
+    {
+      "section": "principles",
+      "label": "mobile",
+      "width": 390,
+      "top": 11676.109375,
+      "height": 1776.953125,
+      "viewportHeight": 844,
+      "slices": [
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.principles-mobile-0.png",
+          "scrollY": 11676
+        },
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.principles-mobile-1.png",
+          "scrollY": 12380
+        },
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.principles-mobile-2.png",
+          "scrollY": 13084
+        }
+      ],
+      "output": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/principles-mobile.png"
+    },
+    {
+      "section": "training",
+      "label": "mobile",
+      "width": 390,
+      "top": 13453.0625,
+      "height": 1757.8125,
+      "viewportHeight": 844,
+      "slices": [
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.training-mobile-0.png",
+          "scrollY": 13453
+        },
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.training-mobile-1.png",
+          "scrollY": 14157
+        },
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.training-mobile-2.png",
+          "scrollY": 14861
+        }
+      ],
+      "output": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/training-mobile.png"
+    },
+    {
+      "section": "contact",
+      "label": "mobile",
+      "width": 390,
+      "top": 15210.875,
+      "height": 1050.59375,
+      "viewportHeight": 844,
+      "slices": [
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.contact-mobile-0.png",
+          "scrollY": 15211
+        },
+        {
+          "path": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/.contact-mobile-1.png",
+          "scrollY": 15355
+        }
+      ],
+      "output": "/home/eazyway/shashidhar-sre-portfolio/screenshots/mobile/contact-mobile.png"
+    }
+  ]
+}

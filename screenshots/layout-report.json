@@ -1,0 +1,214 @@
+[
+  {
+    "width": 1440,
+    "consoleErrors": [],
+    "pageErrors": [],
+    "layout": {
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "overflow": 0,
+      "offenders": [],
+      "navHeight": 64,
+      "sections": [
+        "home",
+        "about",
+        "skills",
+        "experience",
+        "projects",
+        "principles",
+        "training",
+        "contact"
+      ],
+      "serifLoaded": "__Instrument_Serif_ae301a, __Instrument_Serif_Fallback_ae301a, Georgia, \"Times New Roman\", serif"
+    },
+    "anchors": [
+      {
+        "href": "#home",
+        "exists": true
+      },
+      {
+        "href": "#about",
+        "exists": true
+      },
+      {
+        "href": "#skills",
+        "exists": true
+      },
+      {
+        "href": "#experience",
+        "exists": true
+      },
+      {
+        "href": "#projects",
+        "exists": true
+      },
+      {
+        "href": "#contact",
+        "exists": true
+      },
+      {
+        "href": "#training",
+        "exists": true
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "consoleErrors": [],
+    "pageErrors": [],
+    "layout": {
+      "clientWidth": 1280,
+      "scrollWidth": 1280,
+      "overflow": 0,
+      "offenders": [],
+      "navHeight": 64,
+      "sections": [
+        "home",
+        "about",
+        "skills",
+        "experience",
+        "projects",
+        "principles",
+        "training",
+        "contact"
+      ],
+      "serifLoaded": "__Instrument_Serif_ae301a, __Instrument_Serif_Fallback_ae301a, Georgia, \"Times New Roman\", serif"
+    },
+    "anchors": [
+      {
+        "href": "#home",
+        "exists": true
+      },
+      {
+        "href": "#about",
+        "exists": true
+      },
+      {
+        "href": "#skills",
+        "exists": true
+      },
+      {
+        "href": "#experience",
+        "exists": true
+      },
+      {
+        "href": "#projects",
+        "exists": true
+      },
+      {
+        "href": "#contact",
+        "exists": true
+      },
+      {
+        "href": "#training",
+        "exists": true
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "consoleErrors": [],
+    "pageErrors": [],
+    "layout": {
+      "clientWidth": 768,
+      "scrollWidth": 768,
+      "overflow": 0,
+      "offenders": [],
+      "navHeight": 64,
+      "sections": [
+        "home",
+        "about",
+        "skills",
+        "experience",
+        "projects",
+        "principles",
+        "training",
+        "contact"
+      ],
+      "serifLoaded": "__Instrument_Serif_ae301a, __Instrument_Serif_Fallback_ae301a, Georgia, \"Times New Roman\", serif"
+    },
+    "anchors": [
+      {
+        "href": "#home",
+        "exists": true
+      },
+      {
+        "href": "#about",
+        "exists": true
+      },
+      {
+        "href": "#skills",
+        "exists": true
+      },
+      {
+        "href": "#experience",
+        "exists": true
+      },
+      {
+        "href": "#projects",
+        "exists": true
+      },
+      {
+        "href": "#contact",
+        "exists": true
+      },
+      {
+        "href": "#training",
+        "exists": true
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "consoleErrors": [],
+    "pageErrors": [],
+    "layout": {
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "overflow": 0,
+      "offenders": [],
+      "navHeight": 64,
+      "sections": [
+        "home",
+        "about",
+        "skills",
+        "experience",
+        "projects",
+        "principles",
+        "training",
+        "contact"
+      ],
+      "serifLoaded": "__Instrument_Serif_ae301a, __Instrument_Serif_Fallback_ae301a, Georgia, \"Times New Roman\", serif"
+    },
+    "anchors": [
+      {
+        "href": "#home",
+        "exists": true
+      },
+      {
+        "href": "#about",
+        "exists": true
+      },
+      {
+        "href": "#skills",
+        "exists": true
+      },
+      {
+        "href": "#experience",
+        "exists": true
+      },
+      {
+        "href": "#projects",
+        "exists": true
+      },
+      {
+        "href": "#contact",
+        "exists": true
+      },
+      {
+        "href": "#training",
+        "exists": true
+      }
+    ]
+  }
+]

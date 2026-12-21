@@ -1,0 +1,384 @@
+{
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "viewports": {
+    "desktop-1440": {
+      "heroAnimDiff": 523206,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflow": [],
+      "sections": {
+        "home": {
+          "height": 900,
+          "width": 1440
+        },
+        "about": {
+          "height": 1397,
+          "width": 1440
+        },
+        "skills": {
+          "height": 1764,
+          "width": 1440
+        },
+        "experience": {
+          "height": 1429,
+          "width": 1440
+        },
+        "projects": {
+          "height": 2577,
+          "width": 1440
+        },
+        "principles": {
+          "height": 1588,
+          "width": 1440
+        },
+        "education": {
+          "height": 1021,
+          "width": 1440
+        },
+        "contact": {
+          "height": 818,
+          "width": 1440
+        }
+      },
+      "canvases": [
+        {
+          "w": 1440,
+          "h": 900
+        },
+        {
+          "w": 1206,
+          "h": 520
+        },
+        {
+          "w": 1206,
+          "h": 370
+        },
+        {
+          "w": 1206,
+          "h": 370
+        },
+        {
+          "w": 582,
+          "h": 350
+        }
+      ],
+      "title": "Shashidhar Biradar | Site Reliability Engineer"
+    },
+    "laptop-1024": {
+      "heroAnimDiff": 360447,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflow": [],
+      "sections": {
+        "home": {
+          "height": 768,
+          "width": 1024
+        },
+        "about": {
+          "height": 1400,
+          "width": 1024
+        },
+        "skills": {
+          "height": 1740,
+          "width": 1024
+        },
+        "experience": {
+          "height": 1456,
+          "width": 1024
+        },
+        "projects": {
+          "height": 2408,
+          "width": 1024
+        },
+        "principles": {
+          "height": 1583,
+          "width": 1024
+        },
+        "education": {
+          "height": 942,
+          "width": 1024
+        },
+        "contact": {
+          "height": 730,
+          "width": 1024
+        }
+      },
+      "canvases": [
+        {
+          "w": 1024,
+          "h": 768
+        },
+        {
+          "w": 940,
+          "h": 480
+        },
+        {
+          "w": 940,
+          "h": 370
+        },
+        {
+          "w": 940,
+          "h": 370
+        },
+        {
+          "w": 449,
+          "h": 350
+        }
+      ],
+      "title": "Shashidhar Biradar | Site Reliability Engineer"
+    },
+    "tablet-768": {
+      "heroAnimDiff": 107269,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflow": [],
+      "sections": {
+        "home": {
+          "height": 1024,
+          "width": 768
+        },
+        "about": {
+          "height": 2262,
+          "width": 768
+        },
+        "skills": {
+          "height": 2134,
+          "width": 768
+        },
+        "experience": {
+          "height": 1684,
+          "width": 768
+        },
+        "projects": {
+          "height": 4092,
+          "width": 768
+        },
+        "principles": {
+          "height": 1698,
+          "width": 768
+        },
+        "education": {
+          "height": 1228,
+          "width": 768
+        },
+        "contact": {
+          "height": 963,
+          "width": 768
+        }
+      },
+      "canvases": [
+        {
+          "w": 768,
+          "h": 1024
+        },
+        {
+          "w": 705,
+          "h": 420
+        },
+        {
+          "w": 705,
+          "h": 330
+        },
+        {
+          "w": 705,
+          "h": 330
+        },
+        {
+          "w": 705,
+          "h": 320
+        }
+      ],
+      "title": "Shashidhar Biradar | Site Reliability Engineer"
+    },
+    "mobile-390": {
+      "heroAnimDiff": 80087,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": [],
+      "sections": {
+        "home": {
+          "height": 844,
+          "width": 390
+        },
+        "about": {
+          "height": 2572,
+          "width": 390
+        },
+        "skills": {
+          "height": 3163,
+          "width": 390
+        },
+        "experience": {
+          "height": 2445,
+          "width": 390
+        },
+        "projects": {
+          "height": 4562,
+          "width": 390
+        },
+        "principles": {
+          "height": 2434,
+          "width": 390
+        },
+        "education": {
+          "height": 1456,
+          "width": 390
+        },
+        "contact": {
+          "height": 1310,
+          "width": 390
+        }
+      },
+      "canvases": [
+        {
+          "w": 390,
+          "h": 844
+        },
+        {
+          "w": 351,
+          "h": 350
+        },
+        {
+          "w": 351,
+          "h": 280
+        },
+        {
+          "w": 351,
+          "h": 280
+        },
+        {
+          "w": 351,
+          "h": 280
+        }
+      ],
+      "title": "Shashidhar Biradar | Site Reliability Engineer"
+    },
+    "mobile-360": {
+      "heroAnimDiff": 77348,
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflow": [],
+      "sections": {
+        "home": {
+          "height": 780,
+          "width": 360
+        },
+        "about": {
+          "height": 2631,
+          "width": 360
+        },
+        "skills": {
+          "height": 3183,
+          "width": 360
+        },
+        "experience": {
+          "height": 2486,
+          "width": 360
+        },
+        "projects": {
+          "height": 4587,
+          "width": 360
+        },
+        "principles": {
+          "height": 2522,
+          "width": 360
+        },
+        "education": {
+          "height": 1520,
+          "width": 360
+        },
+        "contact": {
+          "height": 1310,
+          "width": 360
+        }
+      },
+      "canvases": [
+        {
+          "w": 360,
+          "h": 780
+        },
+        {
+          "w": 321,
+          "h": 350
+        },
+        {
+          "w": 321,
+          "h": 280
+        },
+        {
+          "w": 321,
+          "h": 280
+        },
+        {
+          "w": 324,
+          "h": 280
+        }
+      ],
+      "title": "Shashidhar Biradar | Site Reliability Engineer"
+    }
+  },
+  "captures": [
+    "desktop-1440/home-viewport.png",
+    "desktop-1440/home.png",
+    "desktop-1440/about.png",
+    "desktop-1440/skills.png",
+    "desktop-1440/experience.png",
+    "desktop-1440/projects.png",
+    "desktop-1440/principles.png",
+    "desktop-1440/education.png",
+    "desktop-1440/contact.png",
+    "desktop-1440/footer.png",
+    "laptop-1024/home-viewport.png",
+    "laptop-1024/home.png",
+    "laptop-1024/about.png",
+    "laptop-1024/skills.png",
+    "laptop-1024/experience.png",
+    "laptop-1024/projects.png",
+    "laptop-1024/principles.png",
+    "laptop-1024/education.png",
+    "laptop-1024/contact.png",
+    "laptop-1024/footer.png",
+    "tablet-768/home-viewport.png",
+    "tablet-768/home.png",
+    "tablet-768/about.png",
+    "tablet-768/skills.png",
+    "tablet-768/experience.png",
+    "tablet-768/projects.png",
+    "tablet-768/principles.png",
+    "tablet-768/education.png",
+    "tablet-768/contact.png",
+    "tablet-768/footer.png",
+    "mobile-390/home-viewport.png",
+    "mobile-390/home.png",
+    "mobile-390/about.png",
+    "mobile-390/skills.png",
+    "mobile-390/experience.png",
+    "mobile-390/projects.png",
+    "mobile-390/principles.png",
+    "mobile-390/education.png",
+    "mobile-390/contact.png",
+    "mobile-390/footer.png",
+    "mobile-360/home-viewport.png",
+    "mobile-360/home.png",
+    "mobile-360/about.png",
+    "mobile-360/skills.png",
+    "mobile-360/experience.png",
+    "mobile-360/projects.png",
+    "mobile-360/principles.png",
+    "mobile-360/education.png",
+    "mobile-360/contact.png",
+    "mobile-360/footer.png"
+  ],
+  "heroHover": {
+    "tried": [
+      {
+        "fx": 0.66,
+        "fy": 0.45,
+        "txt": "Server infrastructureCompute resources supporting application workloads."
+      }
+    ],
+    "found": "Server infrastructureCompute resources supporting application workloads."
+  }
+}
